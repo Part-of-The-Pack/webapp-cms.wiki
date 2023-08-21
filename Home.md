@@ -1,6 +1,7 @@
 ---
 type: intro
 ---
+
 Hello there,
 
 And welcome to this Frequently Asked Questions document about The Pack!
